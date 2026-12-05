@@ -39,7 +39,7 @@ B.Tech IT '26 graduate (CGPA 9.06) who builds systems from the ground up: a mult
 Also: [**Brightmenti**](https://github.com/Nandini905/Brightmenti), a deployed agency web platform (React 19, TypeScript, Tailwind, Vite).
 
 ### Achievements
-- 📄 Co-authored arXiv preprint: *zero-trust framework for AWS* → [ARXIV LINK]
+- 📄 Co-authored arXiv preprint: *zero-trust framework for AWS* → https://arxiv.org/abs/2608.21477
 - 🧩 300+ DSA problems solved ([LeetCode](https://leetcode.com/u/Pathak_NANDINI/))
 - 🎓 B.Tech IT, AKTU — CGPA 9.06 / 10
 - 📜 HackerRank Python (Basic) · Accenture Data Analytics & Visualization (Forage) · Coursera Generative AI
