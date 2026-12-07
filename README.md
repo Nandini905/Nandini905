@@ -1,5 +1,5 @@
 <h1 align="center">Nandini Pathak</h1>
-<p align="center"><b>Software Engineer · Backend & Systems</b><br>
+<p align="center"><b>Software Engineer · Backend & Systems Product managemnt</b><br>
 Java · C++ · Python · Spring Boot</p>
 
 <p align="center">
@@ -13,7 +13,7 @@ Java · C++ · Python · Spring Boot</p>
 ### About
 B.Tech IT '26 graduate (CGPA 9.06) who builds systems from the ground up: a C++ packet analyzer, an offline payment simulation with encrypted packets, and a vector database with HNSW. I care about correctness, concurrency and clean APIs.
 
-- 💼 Product Management Intern @ Times Internet (Jun 2026 – present)
+- 💼 Intern @ Times Internet limited((Economics Times B2B) (Jun 2026 – present)
 - 🧑‍💻 Web Development Intern @ Snap Scale Media (Oct – Dec 2025)
 - 🧩 300+ DSA problems solved
 - 📍 Lucknow, India
