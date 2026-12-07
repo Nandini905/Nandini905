@@ -11,7 +11,7 @@ Java · C++ · Python · Spring Boot</p>
 ---
 
 ### About
-B.Tech IT '26 graduate (CGPA 9.06) who builds systems from the ground up: a multithreaded packet-inspection engine, an offline payment mesh with end-to-end encryption, and a vector database with HNSW. I care about correctness, concurrency and clean APIs.
+B.Tech IT '26 graduate (CGPA 9.06) who builds systems from the ground up: a C++ packet analyzer, an offline payment simulation with encrypted packets, and a vector database with HNSW. I care about correctness, concurrency and clean APIs.
 
 - 💼 Product Management Intern @ Times Internet (Jun 2026 – present)
 - 🧑‍💻 Web Development Intern @ Snap Scale Media (Oct – Dec 2025)
@@ -23,20 +23,23 @@ B.Tech IT '26 graduate (CGPA 9.06) who builds systems from the ground up: a mult
 | | |
 |---|---|
 | **Languages** | Java, C++17, Python, JavaScript, TypeScript, SQL |
-| **Backend** | Spring Boot, REST APIs, JUnit 5, Node.js, Express |
+| **Backend** | Spring Boot, FastAPI, REST APIs, JUnit 5, Pytest, Node.js, Express |
 | **Frontend** | React |
-| **Databases** | MySQL, MongoDB |
+| **Databases** | PostgreSQL, Redis, MySQL, MongoDB |
 | **Core CS** | DSA, DBMS, Computer Networks, OS, Concurrency |
-| **Tools** | Git, CMake, Linux |
+| **Tools** | Git, CMake, Linux, Docker, GitHub Actions, CI/CD |
 
 ### Featured Projects
-| Project | What it does | Stack |
+| Project | Verified engineering evidence | Stack |
 |---|---|---|
-| 🔬 [**dpi-engine**](https://github.com/Nandini905/dpi-engine) | Multithreaded deep packet inspection: byte-level TCP/IP parsing, TLS SNI extraction, per-flow app classification and rule-based blocking. [RESULT: e.g. X packets/sec on Y threads] | C++17, CMake |
-| 📡 [**upi-offline-mesh**](https://github.com/Nandini905/UPI_without_Internet) | Offline UPI-style payments routed over a Bluetooth mesh with hybrid RSA + AES-GCM encryption, atomic idempotency and exactly-once settlement. | Java, Spring Boot |
-| 🧠 [**vectordb-rag-engine**](https://github.com/Nandini905/Your_OWN_Ai) | Vector database built from scratch with HNSW, KD-Tree and brute force benchmarked side by side, plus a local RAG pipeline. | C++, Ollama, REST |
+| [DPI Engine](https://github.com/Nandini905/DPI-engine) | 221,025 packets/sec median end-to-end CLI throughput on 10,000 synthetic packets; PCAP parsing checks | C++17, CMake |
+| [Arth Project Management](https://github.com/Nandini905/arth-project-management-platform) | 17 backend tests passed; PostgreSQL restart persistence, Redis cache and Docker integration verified | FastAPI, React, PostgreSQL, Redis |
+| [Offline Payment Mesh](https://github.com/Nandini905/UPI_without_Internet) | 3 integration tests passed, including concurrent duplicate delivery; simulated payment transport, not live UPI | Java, Spring Boot, JUnit |
+| [VectorDB & RAG Engine](https://github.com/Nandini905/Your_OWN_Ai) | 320 vectors, 50 cosine queries; HNSW recall@5 100% on this dataset, KD-tree 73.2% | C++, Ollama, REST |
+| [Brightmenti](https://github.com/Nandini905/Brightmenti) | Production build verified in 320 ms on CI | React, TypeScript, Vite |
+| [Micromind](https://github.com/Nandini905/Micromind) | 4 engine tests passed; rule-based microsite generation and template conversion | React, JavaScript, Vite |
 
-Also: [**Brightmenti**](https://github.com/Nandini905/Brightmenti), a deployed agency web platform (React 19, TypeScript, Tailwind, Vite).
+Benchmarks are scoped to the documented CI environments and synthetic datasets; build times are not page-load times.
 
 ### Achievements
 - 📄 Co-authored arXiv preprint: *zero-trust framework for AWS* → https://arxiv.org/abs/2608.21477
